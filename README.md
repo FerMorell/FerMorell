@@ -210,6 +210,10 @@ status: always improving 🌸
   <img src="https://img.shields.io/badge/GitHub-CE93D8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
+<a href="https://fernanda-morelli.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-F48FB1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
+
 </div>
 
 <br>
