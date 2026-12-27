@@ -1,10 +1,17 @@
+name: Refresh profile statistics
+
+on:
+  workflow_dispatch:
+  schedule:
     - cron: "15 3 * * *"
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+
     permissions:
       contents: write
+
     steps:
       - uses: actions/checkout@v6
 
@@ -12,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=FerMorell&show_icons=true&theme=rose_pine&hide_border=true&rank_icon=github
+          options: "username=FerMorell&show_icons=true&theme=rose_pine&hide_border=true"
           path: assets/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
@@ -21,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=FerMorell&layout=compact&theme=rose_pine&hide_border=true
+          options: "username=FerMorell&layout=compact&theme=rose_pine&hide_border=true"
           path: assets/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
